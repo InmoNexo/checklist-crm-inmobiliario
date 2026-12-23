@@ -1,7 +1,7 @@
 # Digitalizar una pequeña agencia inmobiliaria: un plan práctico de 30 días
 
-**Propuesta editorial para Inmoblog · Tecnología inmobiliaria**  
-**Autoría propuesta:** InmoNexo  
+**Tecnología inmobiliaria**  
+**Autoría:** InmoNexo  
 **Enfoque:** guía práctica para ordenar procesos antes de incorporar más herramientas.
 
 ## Digitalizar no es comprar más software
@@ -70,4 +70,4 @@ Ese punto de partida ayuda a decidir qué conviene mejorar después. La digitali
 
 ---
 
-*Artículo preparado como propuesta editorial para Inmoblog. Las recomendaciones son generales; cada agencia debe verificar sus obligaciones de protección de datos y las condiciones de los proveedores que evalúe.*
+*Las recomendaciones son generales; cada agencia debe verificar sus obligaciones de protección de datos y las condiciones de los proveedores que evalúe.*
